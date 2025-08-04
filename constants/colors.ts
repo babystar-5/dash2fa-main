@@ -1,0 +1,61 @@
+export const THEME_COLORS = {
+  wordpress: {
+    primary: '#0073aa',
+    secondary: '#00a0d2',
+    accent: '#826eb4',
+    background: '#f1f1f1',
+    surface: '#ffffff',
+    text: '#444',
+    textSecondary: '#666',
+    border: '#e5e5e5',
+    warning: '#f39c12',
+  },
+  blue: {
+    primary: '#007bff',
+    secondary: '#6c757d',
+    accent: '#28a745',
+    background: '#f8f9fa',
+    surface: '#ffffff',
+    text: '#212529',
+    textSecondary: '#6c757d',
+    border: '#dee2e6',
+    warning: '#ffc107',
+  },
+  dark: {
+    primary: '#375174',
+    secondary: '#5b7dad',
+    accent: '#8ab4f8',
+    background: '#202124',
+    surface: '#303134',
+    text: '#e8eaed',
+    textSecondary: '#9aa0a6',
+    border: '#5f6368',
+    warning: '#fdd663',
+  },
+  green: {
+    primary: '#2e7d32',
+    secondary: '#4caf50',
+    accent: '#8bc34a',
+    background: '#f1f8e9',
+    surface: '#ffffff',
+    text: '#33691e',
+    textSecondary: '#689f38',
+    border: '#c5e1a5',
+    warning: '#ff9800',
+  },
+  purple: {
+    primary: '#6200ee',
+    secondary: '#bb86fc',
+    accent: '#03dac6',
+    background: '#f5f0ff',
+    surface: '#ffffff',
+    text: '#3700b3',
+    textSecondary: '#7c4dff',
+    border: '#e0d3ff',
+    warning: '#ff6f00',
+  },
+};
+
+export type ThemeKey = keyof typeof THEME_COLORS;
+
+export const DEFAULT_THEME: ThemeKey = 'wordpress';
